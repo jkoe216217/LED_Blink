@@ -1,0 +1,1 @@
+利用STM32cubeMX配置STM32F103C8T6，生成代码（hal库），在keil中编译并下载，实现LED以500ms的频率闪烁。
